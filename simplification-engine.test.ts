@@ -107,3 +107,32 @@ test('generateWeaknessFocusedSet builds a drill strictly from the specified weak
     assert.equal(q.isWeaknessDrillQuestion, true);
   }
 });
+
+test('analyzeWeaknessProfile never flags a pattern as Slow Calculation when avgTimeSec <= avgTargetSec (8.7s vs 13s regression)', () => {
+  const mockAttempted = [
+    {
+      patternId: 'E7_DEC6_2026_S1_TWO_SQUARES_DIFF',
+      patternName: '6 Dec 2026 Shift 1 & 2: Two Squares Minus ? Equation',
+      difficulty: 'easy',
+      status: 'correct',
+      timeTakenSec: 14.0,
+      aiAnalysis: { targetSeconds: 13 }
+    },
+    {
+      patternId: 'E7_DEC6_2026_S1_TWO_SQUARES_DIFF',
+      patternName: '6 Dec 2026 Shift 1 & 2: Two Squares Minus ? Equation',
+      difficulty: 'easy',
+      status: 'correct',
+      timeTakenSec: 3.4,
+      aiAnalysis: { targetSeconds: 13 }
+    }
+  ];
+
+  const profile = engine.analyzeWeaknessProfile(mockAttempted, null);
+  assert.equal(profile.problemPatterns.length, 0, 'Pattern with 8.7s avg vs 13s target must not be flagged as slow');
+  assert.equal(profile.masteredPatterns.length, 1);
+  assert.equal(profile.masteredPatterns[0].avgTimeSec, 8.7);
+  assert.equal(profile.masteredPatterns[0].avgTargetSec, 13);
+  assert.equal(profile.masteredPatterns[0].problemStatus, 'MASTERED');
+});
+

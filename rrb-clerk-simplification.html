@@ -694,7 +694,13 @@
             try {
                 const raw = localStorage.getItem(STORAGE_KEY_AI_PROFILE);
                 if (!raw) return null;
-                return JSON.parse(raw);
+                const parsed = JSON.parse(raw);
+                if (parsed && window.RRBClerkSimplificationEngine && typeof window.RRBClerkSimplificationEngine.analyzeWeaknessProfile === 'function') {
+                    const normalized = window.RRBClerkSimplificationEngine.analyzeWeaknessProfile([], parsed);
+                    localStorage.setItem(STORAGE_KEY_AI_PROFILE, JSON.stringify(normalized));
+                    return normalized;
+                }
+                return parsed;
             } catch (e) {
                 return null;
             }

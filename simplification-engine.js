@@ -1372,6 +1372,9 @@
                     solveMode: catalogInfo.defaultSolveMode,
                     coachSummary: catalogInfo.coachSummary,
                     attempts: 0,
+                    answeredCount: 0,
+                    answeredTimeSec: 0,
+                    answeredTargetSum: 0,
                     correct: 0,
                     wrong: 0,
                     skipped: 0,
@@ -1382,6 +1385,12 @@
             }
 
             const st = baseStats[pid];
+            if (typeof st.answeredCount !== 'number') {
+                st.answeredCount = (st.correct || 0) + (st.wrong || 0);
+                st.answeredTimeSec = st.totalTimeSec || 0;
+                st.answeredTargetSum = st.targetTimeSum || 0;
+            }
+
             const targetSec = (q.aiAnalysis && q.aiAnalysis.targetSeconds) || 20;
             const takenSec = Number(q.timeTakenSec) || 0;
 
@@ -1391,11 +1400,20 @@
 
             if (q.status === 'correct') {
                 st.correct += 1;
+                st.answeredCount += 1;
+                st.answeredTimeSec = +(st.answeredTimeSec + takenSec).toFixed(1);
+                st.answeredTargetSum += targetSec;
                 if (takenSec > targetSec) {
                     st.slowCount += 1;
                 }
             } else if (q.status === 'wrong') {
                 st.wrong += 1;
+                st.answeredCount += 1;
+                st.answeredTimeSec = +(st.answeredTimeSec + takenSec).toFixed(1);
+                st.answeredTargetSum += targetSec;
+                if (takenSec > targetSec) {
+                    st.slowCount += 1;
+                }
             } else if (q.status === 'skipped') {
                 st.skipped += 1;
             }
@@ -1406,13 +1424,24 @@
 
         for (const pid of Object.keys(baseStats)) {
             const st = baseStats[pid];
-            const avgTimeSec = st.attempts > 0 ? +(st.totalTimeSec / st.attempts).toFixed(1) : 0;
-            const avgTargetSec = st.attempts > 0 ? Math.round(st.targetTimeSum / st.attempts) : 20;
+            const ansCount = typeof st.answeredCount === 'number'
+                ? st.answeredCount
+                : ((st.correct || 0) + (st.wrong || 0));
+            const ansTime = typeof st.answeredTimeSec === 'number' ? st.answeredTimeSec : (st.totalTimeSec || 0);
+            const ansTarget = typeof st.answeredTargetSum === 'number' ? st.answeredTargetSum : (st.targetTimeSum || 0);
+
+            const avgTimeSec = ansCount > 0
+                ? +(ansTime / ansCount).toFixed(1)
+                : (st.attempts > 0 ? +(st.totalTimeSec / st.attempts).toFixed(1) : 0);
+            const avgTargetSec = ansCount > 0
+                ? Math.round(ansTarget / ansCount)
+                : (st.attempts > 0 ? Math.round(st.targetTimeSum / st.attempts) : 20);
             const accuracyPct = st.attempts > 0 ? Math.round((st.correct / st.attempts) * 100) : 0;
             const timeOverrunSec = Math.max(0, +(avgTimeSec - avgTargetSec).toFixed(1));
 
             const hasAccuracyIssue = st.wrong > 0 || st.skipped > 0;
-            const hasSpeedIssue = st.slowCount > 0 || avgTimeSec > avgTargetSec;
+            // Strictly flag as a Speed Problem only when the average solve time actually exceeds the target time
+            const hasSpeedIssue = ansCount > 0 && avgTimeSec > avgTargetSec;
 
             let problemStatus = 'MASTERED';
             if (hasAccuracyIssue && hasSpeedIssue) {
@@ -1426,8 +1455,7 @@
             const weaknessScore = Math.round(
                 st.wrong * 65 +
                 st.skipped * 48 +
-                st.slowCount * 22 +
-                timeOverrunSec * 1.5
+                (hasSpeedIssue ? st.slowCount * 22 + timeOverrunSec * 2 : 0)
             );
 
             const catalogEntry = PYQ_PATTERN_CATALOG[pid];
