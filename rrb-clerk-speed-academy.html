@@ -1,0 +1,1275 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IBPS RRB Clerk Simplification Speed-Tricks Academy (2020–2026 PYQ) — Developed by Ayan</title>
+    <meta name="description" content="Interactive 3-Level IBPS RRB Clerk Prelims Simplification Speed-Tricks Academy (2020–2026 PYQ). Learn Oral vs. Pen-Note calculation tricks first, practice targeted sets, and track mastery with client-side AI.">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .bg-grid-pattern {
+            background-color: #090d16;
+            background-image:
+                radial-gradient(at 0% 0%, rgba(245, 158, 11, 0.12) 0px, transparent 50%),
+                radial-gradient(at 100% 0%, rgba(16, 185, 129, 0.12) 0px, transparent 50%),
+                linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+            background-size: 100% 100%, 100% 100%, 36px 36px, 36px 36px;
+        }
+    </style>
+</head>
+<body class="bg-grid-pattern text-slate-100 min-h-screen flex flex-col font-sans antialiased selection:bg-amber-500 selection:text-slate-950">
+
+    <!-- Top Navigation Header -->
+    <header class="w-full border-b border-slate-800/80 bg-slate-900/80 backdrop-blur-md sticky top-0 z-30">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+                <a href="index.html" class="flex items-center gap-3 group" aria-label="Back to SpeedMath Portal Home">
+                    <div class="w-10 h-10 rounded-xl bg-amber-500/20 border border-amber-500/40 flex items-center justify-center text-amber-400 font-mono font-extrabold text-base group-hover:bg-amber-500 group-hover:text-slate-950 transition-colors">
+                        ⚡
+                    </div>
+                    <div>
+                        <span class="text-base sm:text-lg font-extrabold tracking-tight text-white block">
+                            RRB Clerk <span class="text-amber-400">Speed-Tricks Academy</span>
+                        </span>
+                        <span class="text-xs text-slate-400 block">Learn Trick First → Practice Set → Next Trick (2020–2026 PYQ)</span>
+                    </div>
+                </a>
+            </div>
+
+            <nav class="flex flex-wrap items-center gap-4 text-xs sm:text-sm font-medium text-slate-300" aria-label="Module Navigation">
+                <a href="index.html" class="hover:text-amber-400 transition-colors">Index Hub</a>
+                <span class="text-slate-700" aria-hidden="true">·</span>
+                <a href="addition-subtraction.html" class="hover:text-amber-400 transition-colors">Add &amp; Sub</a>
+                <span class="text-slate-700" aria-hidden="true">·</span>
+                <a href="custom-quiz-engine.html" class="hover:text-amber-400 transition-colors">Tables &amp; %</a>
+                <span class="text-slate-700" aria-hidden="true">·</span>
+                <a href="rrb-clerk-simplification.html" class="hover:text-emerald-400 transition-colors">Simplification Mock</a>
+            </nav>
+
+            <div class="text-xs text-slate-400">
+                Developed by <strong class="text-amber-400 font-bold">Ayan</strong>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="flex-grow w-full max-w-5xl mx-auto px-4 sm:px-6 py-6 sm:py-10">
+
+        <!-- =============================================================== -->
+        <!-- SCREEN 1: ACADEMY HUB & 3-LEVEL SELECTOR                        -->
+        <!-- =============================================================== -->
+        <section id="academyHubScreen" class="space-y-7">
+
+            <!-- Intro Banner -->
+            <div class="p-6 sm:p-8 rounded-2xl bg-slate-900/90 border border-slate-800 space-y-3">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                    <p class="text-xs font-mono uppercase tracking-wider text-amber-400">
+                        Module 04 · 2020–2025 &amp; 6 Dec 2026 (All 4 Shifts) Repeated Calculation Patterns
+                    </p>
+                    <span class="text-xs font-mono text-slate-400">100% Static GitHub Pages Ready · Client-Side AI Tracker</span>
+                </div>
+                <h1 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
+                    RRB Clerk Prelims Calculation Speed-Tricks Academy
+                </h1>
+                <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-3xl">
+                    Choose your level below (<strong class="text-white">Easy</strong>, <strong class="text-white">Moderate</strong>, or <strong class="text-white">Hard</strong>) before starting. In each level, the coach <strong class="text-amber-300">first teaches you 1 high-frequency RRB Clerk shortcut trick</strong> (showing when to solve <strong class="text-emerald-300">100% Orally</strong> vs. <strong class="text-amber-300">1-Line Pen Note</strong>), immediately gives you a <strong class="text-white">practice set on that exact trick</strong>, then teaches the <strong class="text-white">next trick</strong> followed by its practice set.
+                </p>
+            </div>
+
+            <!-- AI Progress & Trick Mastery Dashboard -->
+            <div class="p-5 sm:p-6 rounded-2xl bg-slate-900/95 border border-amber-500/40 space-y-4">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div>
+                        <div class="flex flex-wrap items-center gap-2 text-xs text-amber-300 font-mono">
+                            <span>AI Calculation Speed &amp; Trick Mastery Tracker</span>
+                            <span aria-hidden="true">·</span>
+                            <span id="aiMasterySummaryText" class="text-slate-300">0 / 12 Tricks Mastered · 0 Practice Qs Solved</span>
+                        </div>
+                        <h2 class="text-base sm:text-lg font-extrabold text-white mt-0.5">
+                            Your Personal 2020–2026 Trick Speed Progress
+                        </h2>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-2.5">
+                        <button type="button" id="aiWeakTrickBoosterBtn" onclick="startAiWeakTrickBooster()"
+                            class="px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-xs sm:text-sm transition-all cursor-pointer flex items-center gap-2">
+                            <span>🎯 Practice AI Weak / Slow Tricks Set</span>
+                        </button>
+                        <button type="button" id="resetAcademyProgressBtn" onclick="resetAcademyProgress()"
+                            class="px-3 py-2.5 rounded-xl border border-slate-700 hover:border-rose-500/60 text-slate-400 hover:text-rose-300 text-xs font-semibold transition-colors cursor-pointer hidden">
+                            Reset Progress
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 12-Trick Mastery Progress Bar & Recommendation -->
+                <div class="space-y-2">
+                    <div class="w-full h-2.5 rounded-full bg-slate-950 overflow-hidden border border-slate-800">
+                        <div id="aiMasteryProgressBar" class="h-full bg-gradient-to-r from-amber-500 to-emerald-400 transition-all duration-300" style="width: 4%"></div>
+                    </div>
+                    <div id="aiCoachGlobalBanner" class="text-xs text-slate-300 leading-relaxed">
+                        Select any of the 3 levels below and click <strong>"Start Guided Trick-by-Trick Academy"</strong> to learn Trick #1 and solve your first speed drill.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 1: Choose Your Level (Easy / Moderate / Hard) -->
+            <div class="p-6 sm:p-8 rounded-2xl bg-slate-900/90 border border-slate-800 space-y-6">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-800 pb-4">
+                    <div>
+                        <h2 class="text-lg font-bold text-white">01. Choose Your Calculation Speed Level Before Starting</h2>
+                        <p class="text-xs text-slate-400 mt-0.5">Strictly calibrated to 2020–2026 IBPS RRB Clerk Prelims repeated calculation patterns (No PO-level clutter)</p>
+                    </div>
+                    <span class="text-xs font-mono text-amber-400">4 Core Tricks + 4 Practice Sets per Level</span>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4" role="radiogroup" aria-label="Academy Calculation Level">
+                    <!-- Level 1: Easy -->
+                    <button type="button" id="levelBtn_easy" onclick="selectAcademyLevel('easy')"
+                        class="text-left p-5 rounded-xl border-2 border-amber-500 bg-amber-950/20 transition-all cursor-pointer flex flex-col justify-between gap-4">
+                        <div class="space-y-2">
+                            <div class="flex items-center justify-between">
+                                <span class="text-base font-extrabold text-amber-400">Level 1: Easy</span>
+                                <span class="text-xs font-mono text-slate-400">Target: 6–11s / Q</span>
+                            </div>
+                            <p class="text-xs font-bold text-white">100% Oral Foundation Tricks (Zero Pen)</p>
+                            <p class="text-xs text-slate-300 leading-relaxed">
+                                Master Split-10% &amp; Quartering, Commutative % Flip (a% of b = b% of a), Sight Square Sums, and Double-and-Halve for .5 decimals.
+                            </p>
+                        </div>
+                        <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs font-mono">
+                            <span class="text-emerald-400">🧠 100% Oral Execution</span>
+                            <span id="levelMasteryCount_easy" class="text-slate-300">0/4 Mastered</span>
+                        </div>
+                    </button>
+
+                    <!-- Level 2: Moderate -->
+                    <button type="button" id="levelBtn_moderate" onclick="selectAcademyLevel('moderate')"
+                        class="text-left p-5 rounded-xl border-2 border-slate-800 bg-slate-950/70 hover:border-slate-700 transition-all cursor-pointer flex flex-col justify-between gap-4">
+                        <div class="space-y-2">
+                            <div class="flex items-center justify-between">
+                                <span class="text-base font-extrabold text-sky-400">Level 2: Moderate</span>
+                                <span class="text-xs font-mono text-slate-400">Target: 10–14s / Q</span>
+                            </div>
+                            <p class="text-xs font-bold text-white">Rapid Conversion &amp; 1-Anchor Tricks</p>
+                            <p class="text-xs text-slate-300 leading-relaxed">
+                                Master Clerk Reciprocal % (12.5%, 16.66%, 14.28%), Mixed-Fraction Integer Split, Nested Root Cancel-First, and ×11 / N(N+1) Split.
+                            </p>
+                        </div>
+                        <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs font-mono">
+                            <span class="text-sky-300">🧠 Oral + 1 Mental Anchor</span>
+                            <span id="levelMasteryCount_moderate" class="text-slate-300">0/4 Mastered</span>
+                        </div>
+                    </button>
+
+                    <!-- Level 3: Hard (RRB Clerk Ceiling) -->
+                    <button type="button" id="levelBtn_hard" onclick="selectAcademyLevel('hard')"
+                        class="text-left p-5 rounded-xl border-2 border-slate-800 bg-slate-950/70 hover:border-slate-700 transition-all cursor-pointer flex flex-col justify-between gap-4">
+                        <div class="space-y-2">
+                            <div class="flex items-center justify-between">
+                                <span class="text-base font-extrabold text-emerald-400">Level 3: Hard (Clerk Ceiling)</span>
+                                <span class="text-xs font-mono text-slate-400">Target: 12–17s / Q</span>
+                            </div>
+                            <p class="text-xs font-bold text-white">1-Line Pen Note &amp; Option Sniper Tricks</p>
+                            <p class="text-xs text-slate-300 leading-relaxed">
+                                Master 6 Dec 2026 Common-Factor Division (? × 14 = 560+420−140), Reverse (?)² − K Equations, RHS (? ÷ k) Trap Killer, and Unit-Digit Sniper.
+                            </p>
+                        </div>
+                        <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs font-mono">
+                            <span class="text-amber-300">✍️ Max 1-Line Pen Note</span>
+                            <span id="levelMasteryCount_hard" class="text-slate-300">0/4 Mastered</span>
+                        </div>
+                    </button>
+                </div>
+
+                <!-- Practice Set Size Selector & Primary Guided Launch CTA -->
+                <div class="p-4 sm:p-5 rounded-xl bg-slate-950/90 border border-slate-800 flex flex-col md:flex-row md:items-center justify-between gap-4">
+                    <div class="flex flex-wrap items-center gap-3">
+                        <label for="practiceSetCountSelect" class="text-xs sm:text-sm font-bold text-slate-200">
+                            Practice Questions After Each Trick Lesson:
+                        </label>
+                        <div class="flex items-center gap-1.5" role="group" aria-label="Questions per trick practice set">
+                            <button type="button" id="setSizeBtn_3" onclick="setPracticeQuestionsPerTrick(3)"
+                                class="px-3 py-1.5 rounded-lg text-xs font-mono font-bold bg-slate-800 text-slate-300 hover:bg-slate-700 cursor-pointer">
+                                3 Qs (Quick)
+                            </button>
+                            <button type="button" id="setSizeBtn_5" onclick="setPracticeQuestionsPerTrick(5)"
+                                class="px-3 py-1.5 rounded-lg text-xs font-mono font-bold bg-amber-500 text-slate-950 cursor-pointer">
+                                5 Qs (Recommended)
+                            </button>
+                            <button type="button" id="setSizeBtn_8" onclick="setPracticeQuestionsPerTrick(8)"
+                                class="px-3 py-1.5 rounded-lg text-xs font-mono font-bold bg-slate-800 text-slate-300 hover:bg-slate-700 cursor-pointer">
+                                8 Qs (Deep Drill)
+                            </button>
+                        </div>
+                    </div>
+
+                    <button type="button" id="startGuidedLevelBtn" onclick="startGuidedLevelFlow()"
+                        class="w-full md:w-auto px-7 py-3.5 rounded-xl bg-gradient-to-r from-amber-500 to-emerald-500 hover:from-amber-400 hover:to-emerald-400 text-slate-950 font-extrabold text-sm sm:text-base shadow-lg shadow-amber-500/20 transition-all cursor-pointer flex items-center justify-center gap-2">
+                        <span id="startGuidedLevelBtnText">Start Level 1 Guided Flow (Trick 1 → Practice → Trick 2...) →</span>
+                    </button>
+                </div>
+
+                <!-- Step 2: Curriculum Cards for the Selected Level (Jump to Any Trick Lesson Directly) -->
+                <div class="space-y-3 pt-2">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <h3 id="levelCurriculumHeading" class="text-sm sm:text-base font-extrabold text-white">
+                            Level 1 (Easy) Trick-by-Trick Sequence — Click Any Trick to Learn &amp; Practice
+                        </h3>
+                        <span class="text-xs text-slate-400">Learn Trick First → Solve Practice Set → Unlock Next Trick</span>
+                    </div>
+                    <div id="levelTricksGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <!-- Populated dynamically by renderLevelTricksGrid() -->
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- =============================================================== -->
+        <!-- SCREEN 2: INTERACTIVE TRICK LESSON SCREEN ("LEARN TRICK FIRST") -->
+        <!-- =============================================================== -->
+        <section id="trickLessonScreen" class="hidden space-y-6">
+
+            <!-- Lesson Progress Header Bar -->
+            <div class="p-4 sm:p-5 rounded-2xl bg-slate-900/90 border border-slate-800 flex flex-wrap items-center justify-between gap-3">
+                <div class="flex items-center gap-3">
+                    <span id="lessonStepBadge" class="px-3 py-1.5 rounded-xl bg-amber-500/20 border border-amber-500/40 text-amber-300 font-mono font-extrabold text-xs">
+                        STEP 1 OF 2 · LEARN THE TRICK FIRST
+                    </span>
+                    <div>
+                        <span id="lessonLevelAndOrderLabel" class="text-xs font-mono text-slate-400 block">Level 1 (Easy) · Trick 1 of 4</span>
+                        <span class="text-xs text-emerald-400 font-semibold block">Next Up: Targeted Practice Set on This Exact Trick</span>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-2">
+                    <button type="button" onclick="returnToAcademyHub()"
+                        class="px-3.5 py-2 rounded-xl border border-slate-700 hover:border-slate-500 text-xs font-semibold text-slate-300 hover:text-white transition-colors cursor-pointer">
+                        ← Back to Levels Hub
+                    </button>
+                </div>
+            </div>
+
+            <!-- Main Trick Teaching Card -->
+            <div class="p-6 sm:p-8 rounded-2xl bg-slate-900/95 border border-amber-500/40 space-y-6">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-800 pb-5">
+                    <div class="space-y-1">
+                        <div class="flex flex-wrap items-center gap-2 text-xs font-mono">
+                            <span id="lessonPyqFreqTag" class="text-sky-400">Asked in 90%+ Shifts (2020–2026)</span>
+                            <span aria-hidden="true" class="text-slate-600">·</span>
+                            <span id="lessonTargetTimeTag" class="text-amber-300 font-bold">Exam Target: 10s</span>
+                        </div>
+                        <h2 id="lessonTrickTitle" class="text-xl sm:text-2xl font-extrabold text-white">
+                            Split-10% &amp; Quartering Percentage Trick
+                        </h2>
+                    </div>
+                    <div id="lessonSolveModeBadge" class="px-3.5 py-2 rounded-xl bg-emerald-950/90 border border-emerald-500/40 text-emerald-300 font-extrabold text-xs whitespace-nowrap self-start sm:self-center">
+                        🧠 100% Oral Execution (Zero Pen)
+                    </div>
+                </div>
+
+                <!-- Core Formula Strip -->
+                <div class="p-4 rounded-xl bg-slate-950/90 border border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                    <span class="text-xs font-bold uppercase tracking-wider text-amber-400 shrink-0">Core Speed Rule:</span>
+                    <span id="lessonFormulaSummary" class="font-mono text-xs sm:text-sm font-bold text-white">
+                        15% of N = (N÷10) + half | 25% of N = N ÷ 4
+                    </span>
+                </div>
+
+                <!-- Side-by-Side Comparison: Slow School Method vs. Fast Topper Trick -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="p-4 sm:p-5 rounded-xl bg-rose-950/20 border border-rose-500/30 space-y-2">
+                        <div class="flex items-center justify-between text-xs font-bold text-rose-400">
+                            <span>❌ Slow Traditional Method (Avoid in Exam)</span>
+                            <span class="font-mono">~26–32s</span>
+                        </div>
+                        <p id="lessonSlowMethodText" class="text-xs sm:text-sm text-slate-300 leading-relaxed"></p>
+                    </div>
+
+                    <div class="p-4 sm:p-5 rounded-xl bg-emerald-950/25 border border-emerald-500/40 space-y-2">
+                        <div class="flex items-center justify-between text-xs font-bold text-emerald-400">
+                            <span>⚡ RRB Clerk Topper Speed Trick (Use This!)</span>
+                            <span id="lessonFastTimeLabel" class="font-mono">~7–10s</span>
+                        </div>
+                        <p id="lessonFastTrickText" class="text-xs sm:text-sm text-white font-medium leading-relaxed"></p>
+                    </div>
+                </div>
+
+                <!-- Exam Execution Blueprint: What to Do Orally vs. What to Write on Paper -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-1">
+                    <div class="p-4 rounded-xl bg-slate-950/80 border border-slate-800 space-y-1.5">
+                        <p class="text-xs font-extrabold text-emerald-400">🧠 What Happens in Your Head (Oral Part)</p>
+                        <p id="lessonOralBlueprintText" class="text-xs sm:text-sm text-slate-200 leading-relaxed"></p>
+                    </div>
+                    <div class="p-4 rounded-xl bg-slate-950/80 border border-slate-800 space-y-1.5">
+                        <p class="text-xs font-extrabold text-amber-400">✍️ What to Jot on Rough Sheet (Pen Rule)</p>
+                        <p id="lessonPenBlueprintText" class="text-xs sm:text-sm text-slate-200 leading-relaxed"></p>
+                    </div>
+                </div>
+
+                <!-- 2 Step-by-Step Worked Examples from 2020–2026 RRB Clerk Prelims -->
+                <div class="space-y-3 pt-2">
+                    <h3 class="text-sm font-extrabold text-white">
+                        Worked Examples from 2020–2026 RRB Clerk Prelims Papers (See the Trick in Action)
+                    </h3>
+                    <div id="lessonWorkedExamplesContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <!-- Populated dynamically -->
+                    </div>
+                </div>
+
+                <!-- Launch Practice Set CTA Footer -->
+                <div class="pt-4 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4">
+                    <div class="text-xs text-slate-300">
+                        Ready to test this shortcut? You will now get <strong id="lessonPracticeCountLabel" class="text-amber-400">5 practice questions</strong> built strictly around this trick.
+                    </div>
+                    <button type="button" id="launchTrickPracticeBtn" onclick="startPracticeForCurrentTrick()"
+                        class="w-full sm:w-auto px-7 py-4 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-400 hover:to-teal-400 text-slate-950 font-extrabold text-sm sm:text-base shadow-lg shadow-emerald-500/20 transition-all cursor-pointer flex items-center justify-center gap-2 whitespace-nowrap">
+                        <span>I Got the Trick! Start Practice Set Now →</span>
+                    </button>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- =============================================================== -->
+        <!-- SCREEN 3: TARGETED TRICK PRACTICE SET SCREEN                    -->
+        <!-- =============================================================== -->
+        <section id="trickPracticeScreen" class="hidden space-y-6">
+
+            <!-- Top Status & Live Timer Bar -->
+            <div class="p-4 sm:p-5 rounded-2xl bg-slate-900/90 border border-slate-800 flex flex-wrap items-center justify-between gap-4">
+                <div class="flex flex-wrap items-center gap-3 text-xs sm:text-sm">
+                    <span class="font-mono font-bold text-amber-400">
+                        Practice Q <span id="pracCurrentQNum">1</span> / <span id="pracTotalQNum">5</span>
+                    </span>
+                    <span class="text-slate-600" aria-hidden="true">·</span>
+                    <span id="pracActiveTrickBadge" class="text-xs font-bold text-emerald-400">Trick 1 Practice</span>
+                    <span class="text-slate-600" aria-hidden="true">·</span>
+                    <span class="text-xs text-slate-300">
+                        ✓ <strong id="pracLiveCorrect" class="text-emerald-400 font-mono">0</strong>
+                        &nbsp;✗ <strong id="pracLiveWrong" class="text-rose-400 font-mono">0</strong>
+                        &nbsp;⏭ <strong id="pracLiveSkipped" class="text-amber-400 font-mono">0</strong>
+                    </span>
+                </div>
+
+                <div class="flex items-center gap-3">
+                    <div class="flex items-center gap-2 font-mono text-xs sm:text-sm text-slate-200 bg-slate-950 px-3 py-1.5 rounded-xl border border-slate-800">
+                        <i class="fa-regular fa-clock text-amber-400"></i>
+                        <span id="pracQuestionTimerLive">0.0s</span>
+                        <span class="text-slate-600">|</span>
+                        <span id="pracTargetTimeLabel" class="text-emerald-400 text-xs">Target: 10s</span>
+                    </div>
+                    <button type="button" id="reopenTrickLessonBtn" onclick="reopenCurrentTrickLesson()"
+                        class="px-3 py-1.5 rounded-xl border border-amber-500/40 text-xs font-semibold text-amber-300 hover:bg-amber-500/10 transition-colors cursor-pointer">
+                        📖 View Trick Lesson
+                    </button>
+                </div>
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="w-full h-1.5 rounded-full bg-slate-900 overflow-hidden">
+                <div id="pracProgressBar" class="h-full bg-amber-500 transition-all duration-300" style="width: 20%"></div>
+            </div>
+
+            <!-- Active Trick Reminder Banner -->
+            <div class="p-3.5 sm:p-4 rounded-xl bg-slate-900/90 border border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs">
+                <div class="space-y-0.5">
+                    <span class="font-bold text-amber-400">Active Trick Rule:</span>
+                    <span id="pracActiveFormulaReminder" class="font-mono text-slate-200 ml-1"></span>
+                </div>
+                <button type="button" onclick="toggleLiveStepBreakdownHint()"
+                    class="text-xs font-bold text-sky-400 hover:text-sky-300 underline cursor-pointer self-start sm:self-center shrink-0">
+                    💡 Show How Trick Applies to This Question
+                </button>
+            </div>
+
+            <!-- Collapsible Live Step-by-Step Hint for the Current Question -->
+            <div id="pracLiveHintBox" class="hidden p-4 rounded-xl bg-sky-950/30 border border-sky-500/40 space-y-1.5 text-xs">
+                <p class="font-extrabold text-sky-300">Live Trick Coaching for These Exact Numbers:</p>
+                <p id="pracLiveHintOral" class="text-slate-200"></p>
+                <p id="pracLiveHintPen" class="text-amber-300 font-mono"></p>
+            </div>
+
+            <!-- Question Expression Card + 4 Options -->
+            <div class="p-6 sm:p-8 rounded-2xl bg-slate-900/95 border border-slate-800 space-y-6">
+                <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-400">
+                    <span id="pracQuestionTrickTitle" class="font-bold text-slate-200">Split-10% &amp; Quartering Trick</span>
+                    <span id="pracSolveModeTag" class="px-2.5 py-1 rounded-lg bg-emerald-950/90 border border-emerald-500/40 text-emerald-300 font-bold text-xs">
+                        🧠 Solve 100% Orally (No Pen)
+                    </span>
+                </div>
+
+                <!-- Expression Display -->
+                <div class="p-6 sm:p-8 rounded-2xl bg-slate-950 border border-slate-800/90 text-center">
+                    <p id="pracExpressionText" class="font-mono text-2xl sm:text-4xl font-extrabold text-white tracking-wide leading-snug">
+                        (15% of 480) + (25% of 640) = ?
+                    </p>
+                </div>
+
+                <!-- 4 MCQ Option Buttons -->
+                <div id="pracOptionsContainer" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5" role="group" aria-label="4 Answer Options">
+                    <!-- Rendered dynamically -->
+                </div>
+
+                <!-- Instant Step-by-Step Trick Breakdown Feedback Panel (Revealed after answer/skip) -->
+                <div id="pracFeedbackPanel" class="hidden p-5 rounded-xl border space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <p id="pracFeedbackHeading" class="text-sm sm:text-base font-extrabold"></p>
+                        <span id="pracFeedbackSpeedBadge" class="text-xs font-mono font-bold"></span>
+                    </div>
+
+                    <div class="p-3.5 rounded-xl bg-slate-950/90 border border-slate-800/90 space-y-2 text-xs">
+                        <p class="font-extrabold text-amber-400 uppercase tracking-wider">
+                            ⚡ How to Solve This in Under <span id="pracFeedbackTargetSec">10</span>s Using the Trick:
+                        </p>
+                        <div id="pracFeedbackStepsList" class="space-y-1 font-mono text-slate-200"></div>
+                        <p id="pracFeedbackPenRule" class="text-emerald-300 font-semibold pt-1 border-t border-slate-800/80"></p>
+                    </div>
+                </div>
+
+                <!-- Skip & Next Action Bar -->
+                <div class="pt-4 border-t border-slate-800 flex flex-wrap items-center justify-between gap-3">
+                    <div class="text-xs text-slate-400">
+                        Keys <kbd class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 font-mono">1–4</kbd> or <kbd class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 font-mono">A–D</kbd> to pick · <kbd class="px-1.5 py-0.5 rounded bg-slate-800 text-amber-300 font-mono">S</kbd> to Skip · <kbd class="px-1.5 py-0.5 rounded bg-slate-800 text-emerald-300 font-mono">Enter ↵</kbd> for Next
+                    </div>
+
+                    <div class="flex items-center gap-3 w-full sm:w-auto justify-end">
+                        <button type="button" id="pracSkipBtn" onclick="handlePracticeSkip()"
+                            class="px-5 py-3 rounded-xl border border-amber-500/40 bg-amber-500/10 hover:bg-amber-500/20 text-amber-300 font-bold text-sm transition-all cursor-pointer">
+                            Skip Question
+                        </button>
+                        <button type="button" id="pracNextBtn" onclick="handlePracticeNext()"
+                            class="px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-sm transition-all cursor-pointer">
+                            <span id="pracNextBtnText">Next Question →</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- =============================================================== -->
+        <!-- SCREEN 4: TRICK CHECKPOINT & NEXT-TRICK PROGRESSION SCREEN      -->
+        <!-- =============================================================== -->
+        <section id="trickCheckpointScreen" class="hidden space-y-6">
+
+            <div class="p-6 sm:p-8 rounded-2xl bg-slate-900/95 border border-emerald-500/40 space-y-6">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-800 pb-5">
+                    <div>
+                        <span id="checkpointStepLabel" class="text-xs font-mono uppercase tracking-wider text-emerald-400 block">
+                            Trick Practice Set Complete · AI Speed Evaluation
+                        </span>
+                        <h2 id="checkpointTitle" class="text-2xl sm:text-3xl font-extrabold text-white mt-1">
+                            Trick 1 Practice Report
+                        </h2>
+                    </div>
+
+                    <div id="checkpointMasteryBadge" class="px-4 py-2 rounded-xl bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 font-extrabold text-xs sm:text-sm self-start sm:self-center">
+                        ⚡ Mastered at Topper Speed!
+                    </div>
+                </div>
+
+                <!-- Summary Metrics -->
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+                    <div class="p-4 rounded-xl bg-slate-950/80 border border-slate-800">
+                        <p class="text-xs text-slate-400">Accuracy</p>
+                        <p id="cpAccuracyVal" class="text-2xl font-mono font-extrabold text-emerald-400 mt-1">100%</p>
+                        <p id="cpScoreBreakdown" class="text-xs text-slate-400 mt-1">5 Correct · 0 Wrong</p>
+                    </div>
+                    <div class="p-4 rounded-xl bg-slate-950/80 border border-slate-800">
+                        <p class="text-xs text-slate-400">Your Avg Speed</p>
+                        <p id="cpAvgSpeedVal" class="text-2xl font-mono font-extrabold text-sky-400 mt-1">7.8s</p>
+                        <p id="cpTargetSpeedSub" class="text-xs text-slate-400 mt-1">Target: 10s / Q</p>
+                    </div>
+                    <div class="p-4 rounded-xl bg-slate-950/80 border border-slate-800">
+                        <p class="text-xs text-slate-400">Fast Within Target</p>
+                        <p id="cpFastCountVal" class="text-2xl font-mono font-extrabold text-amber-400 mt-1">5 / 5</p>
+                        <p class="text-xs text-slate-400 mt-1">Questions ≤ Target Time</p>
+                    </div>
+                    <div class="p-4 rounded-xl bg-slate-950/80 border border-slate-800">
+                        <p class="text-xs text-slate-400">Overall Academy Progress</p>
+                        <p id="cpTotalMasteredVal" class="text-2xl font-mono font-extrabold text-white mt-1">1 / 12</p>
+                        <p class="text-xs text-slate-400 mt-1">2020–2026 Tricks Mastered</p>
+                    </div>
+                </div>
+
+                <!-- AI Speed Coach Verdict & Next Action Box -->
+                <div class="p-5 sm:p-6 rounded-2xl bg-slate-950/90 border border-amber-500/40 space-y-4">
+                    <div class="space-y-1.5">
+                        <p id="cpAiVerdictHeading" class="text-base sm:text-lg font-extrabold text-amber-300">
+                            AI Coach Verdict: Great Speed &amp; Accuracy! Ready for the Next Trick.
+                        </p>
+                        <p id="cpAiVerdictDetail" class="text-xs sm:text-sm text-slate-300 leading-relaxed"></p>
+                    </div>
+
+                    <div class="pt-3 border-t border-slate-800/80 flex flex-wrap items-center justify-between gap-3">
+                        <button type="button" onclick="repeatCurrentTrickPracticeSet()"
+                            class="px-4 py-3 rounded-xl border border-slate-700 hover:border-amber-400 text-slate-200 hover:text-amber-300 font-bold text-xs sm:text-sm transition-colors cursor-pointer">
+                            ↻ Practice More on This Same Trick
+                        </button>
+                        <button type="button" id="cpNextTrickPrimaryBtn" onclick="advanceToNextTrickInSequence()"
+                            class="px-6 py-3.5 rounded-xl bg-gradient-to-r from-amber-500 to-emerald-500 hover:from-amber-400 hover:to-emerald-400 text-slate-950 font-extrabold text-xs sm:text-sm shadow-lg shadow-amber-500/20 transition-all cursor-pointer">
+                            <span id="cpNextTrickPrimaryBtnText">Learn Next Trick (Trick #2) →</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Question-by-Question Trick Execution Review -->
+                <div class="space-y-3 pt-2">
+                    <div class="flex items-center justify-between">
+                        <h3 class="text-sm font-bold text-white">Practice Set Review &amp; Step-by-Step Trick Solutions</h3>
+                        <button type="button" onclick="returnToAcademyHub()"
+                            class="text-xs font-bold text-amber-400 hover:text-amber-300 cursor-pointer">
+                            ← Return to 3-Level Academy Hub
+                        </button>
+                    </div>
+                    <div id="cpReviewLogContainer" class="space-y-3"></div>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full border-t border-slate-800/80 bg-slate-950/80 py-5 mt-auto">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+            <span>SpeedMath Portal · IBPS RRB Clerk Simplification Speed-Tricks Academy (100% Static GitHub Pages Compatible)</span>
+            <span>Developed by <strong class="text-amber-400">Ayan</strong></span>
+        </div>
+    </footer>
+
+    <!-- Pure Client-Side Speed Academy Engine -->
+    <script src="speed-academy-engine.js"></script>
+    <script>
+        const OPTION_LETTERS = ['A', 'B', 'C', 'D'];
+        const STORAGE_KEY_ACADEMY_PROFILE = 'rrb_clerk_speed_academy_profile_v1';
+
+        const LEVEL_META = {
+            easy: {
+                name: 'Level 1 (Easy · 100% Oral Foundation)',
+                shortName: 'Level 1 (Easy)',
+                nextLevel: 'moderate'
+            },
+            moderate: {
+                name: 'Level 2 (Moderate · Rapid Conversion & Split)',
+                shortName: 'Level 2 (Moderate)',
+                nextLevel: 'hard'
+            },
+            hard: {
+                name: 'Level 3 (Hard · RRB Clerk Prelims Ceiling)',
+                shortName: 'Level 3 (Hard)',
+                nextLevel: null
+            }
+        };
+
+        let academyState = {
+            selectedLevel: 'easy',
+            questionsPerTrick: 5,
+            currentTrickIndexInLevel: 0,
+            currentTrickId: 'L1_T1_SPLIT_10_5_QUARTER',
+            isAiBoosterMode: false,
+            practiceQuestions: [],
+            currentQIndex: 0,
+            isAnsweredOrSkipped: false,
+            correctCount: 0,
+            wrongCount: 0,
+            skippedCount: 0,
+            questionStartTimeMs: 0,
+            qTimerInterval: null,
+            profile: null
+        };
+
+        function loadAcademyProfile() {
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY_ACADEMY_PROFILE);
+                const parsed = raw ? JSON.parse(raw) : null;
+                const normalized = window.RRBClerkSpeedAcademyEngine.updateAcademyProgressProfile([], parsed);
+                return normalized;
+            } catch (e) {
+                return window.RRBClerkSpeedAcademyEngine.updateAcademyProgressProfile([], null);
+            }
+        }
+
+        function saveAcademyProfile(profile) {
+            try {
+                localStorage.setItem(STORAGE_KEY_ACADEMY_PROFILE, JSON.stringify(profile));
+            } catch (e) {}
+        }
+
+        function resetAcademyProgress() {
+            try {
+                localStorage.removeItem(STORAGE_KEY_ACADEMY_PROFILE);
+            } catch (e) {}
+            academyState.profile = loadAcademyProfile();
+            renderAcademyHub();
+        }
+
+        function showScreen(screenId) {
+            ['academyHubScreen', 'trickLessonScreen', 'trickPracticeScreen', 'trickCheckpointScreen'].forEach(id => {
+                const el = document.getElementById(id);
+                if (!el) return;
+                if (id === screenId) el.classList.remove('hidden');
+                else el.classList.add('hidden');
+            });
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function selectAcademyLevel(level) {
+            academyState.selectedLevel = level;
+            ['easy', 'moderate', 'hard'].forEach(k => {
+                const btn = document.getElementById(`levelBtn_${k}`);
+                if (!btn) return;
+                if (k === level) {
+                    btn.className = 'text-left p-5 rounded-xl border-2 border-amber-500 bg-amber-950/20 transition-all cursor-pointer flex flex-col justify-between gap-4';
+                } else {
+                    btn.className = 'text-left p-5 rounded-xl border-2 border-slate-800 bg-slate-950/70 hover:border-slate-700 transition-all cursor-pointer flex flex-col justify-between gap-4';
+                }
+            });
+
+            const meta = LEVEL_META[level];
+            document.getElementById('startGuidedLevelBtnText').textContent =
+                `Start ${meta.shortName} Guided Flow (Trick 1 → Practice → Trick 2...) →`;
+            document.getElementById('levelCurriculumHeading').textContent =
+                `${meta.name} — 4 Core Speed Tricks (Click Any Trick to Learn First & Practice)`;
+
+            renderLevelTricksGrid();
+        }
+
+        function setPracticeQuestionsPerTrick(count) {
+            academyState.questionsPerTrick = count;
+            [3, 5, 8].forEach(c => {
+                const btn = document.getElementById(`setSizeBtn_${c}`);
+                if (!btn) return;
+                if (c === count) {
+                    btn.className = 'px-3 py-1.5 rounded-lg text-xs font-mono font-bold bg-amber-500 text-slate-950 cursor-pointer';
+                } else {
+                    btn.className = 'px-3 py-1.5 rounded-lg text-xs font-mono font-bold bg-slate-800 text-slate-300 hover:bg-slate-700 cursor-pointer';
+                }
+            });
+        }
+
+        function renderAcademyHub() {
+            const profile = loadAcademyProfile();
+            academyState.profile = profile;
+
+            const mastered = profile.masteredCount || 0;
+            const totalTricks = profile.totalTricksCount || 12;
+            const solved = profile.totalPracticeSolved || 0;
+
+            document.getElementById('aiMasterySummaryText').textContent =
+                `${mastered} / ${totalTricks} Tricks Mastered · ${solved} Practice Qs Solved`;
+
+            const pct = Math.max(4, Math.round((mastered / totalTricks) * 100));
+            document.getElementById('aiMasteryProgressBar').style.width = `${pct}%`;
+
+            const resetBtn = document.getElementById('resetAcademyProgressBtn');
+            if (solved > 0) resetBtn.classList.remove('hidden');
+            else resetBtn.classList.add('hidden');
+
+            const banner = document.getElementById('aiCoachGlobalBanner');
+            if (profile.weakOrSlowTricks && profile.weakOrSlowTricks.length > 0) {
+                const topWeak = profile.weakOrSlowTricks[0];
+                banner.innerHTML = `<strong class="text-amber-400">AI Priority Recommendation:</strong> Your biggest speed gain is on <strong>${topWeak.title}</strong> (${topWeak.avgTimeSec}s avg vs ${topWeak.targetSeconds}s target, ${topWeak.accuracyPct}% accuracy). Click <strong>"🎯 Practice AI Weak / Slow Tricks Set"</strong> above or drill its lesson below.`;
+            } else if (solved > 0) {
+                banner.innerHTML = `<strong class="text-emerald-400">AI Speed Status:</strong> Every trick you have practiced so far is within RRB Clerk Prelims target speed! Continue unlocking the remaining tricks across all 3 levels.`;
+            } else {
+                banner.innerHTML = `Select any of the 3 levels below and click <strong>"Start Guided Flow"</strong> to learn Trick #1 first and immediately practice it.`;
+            }
+
+            // Update per-level mastered counters
+            ['easy', 'moderate', 'hard'].forEach(lvl => {
+                const summaries = (profile.trickSummaries || []).filter(s => s.level === lvl);
+                const mCount = summaries.filter(s => s.masteryStatus === 'MASTERED').length;
+                const el = document.getElementById(`levelMasteryCount_${lvl}`);
+                if (el) el.textContent = `${mCount}/4 Mastered`;
+            });
+
+            renderLevelTricksGrid();
+        }
+
+        function renderLevelTricksGrid() {
+            const profile = academyState.profile || loadAcademyProfile();
+            const tricks = window.RRBClerkSpeedAcademyEngine.getTricksByLevel(academyState.selectedLevel);
+            const summaryMap = {};
+            (profile.trickSummaries || []).forEach(s => {
+                summaryMap[s.trickId] = s;
+            });
+
+            const grid = document.getElementById('levelTricksGrid');
+            grid.innerHTML = tricks.map((t, idx) => {
+                const stat = summaryMap[t.trickId] || { masteryStatus: 'UNTRIED', attempts: 0, accuracyPct: 0, avgTimeSec: 0 };
+                let statusHtml = `<span class="text-xs font-mono text-slate-400">Not Practiced Yet</span>`;
+                if (stat.masteryStatus === 'MASTERED') {
+                    statusHtml = `<span class="text-xs font-mono font-bold text-emerald-400">⚡ Mastered (${stat.avgTimeSec}s / ${t.targetSeconds}s · ${stat.accuracyPct}%)</span>`;
+                } else if (stat.masteryStatus === 'SPEED_LAG') {
+                    statusHtml = `<span class="text-xs font-mono font-bold text-amber-400">🐢 Speed Lag (${stat.avgTimeSec}s vs ${t.targetSeconds}s target)</span>`;
+                } else if (stat.masteryStatus === 'NEEDS_PRACTICE') {
+                    statusHtml = `<span class="text-xs font-mono font-bold text-rose-400">↻ Needs Practice (${stat.accuracyPct}% acc)</span>`;
+                }
+
+                const modeLabel = t.solveMode === 'ORAL' ? '🧠 100% Oral' : '✍️ 1-Line Pen Note';
+                const sampleExpr = t.workedExamples && t.workedExamples[0] ? t.workedExamples[0].expression : '';
+
+                return `
+                    <div class="p-5 rounded-xl bg-slate-950/90 border border-slate-800 hover:border-amber-500/50 transition-all flex flex-col justify-between gap-4">
+                        <div class="space-y-2.5">
+                            <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+                                <span class="font-mono font-extrabold text-amber-400">TRICK 0${t.orderInLevel} · ${modeLabel}</span>
+                                ${statusHtml}
+                            </div>
+                            <h4 class="text-base font-extrabold text-white">${t.title}</h4>
+                            <p class="text-xs text-slate-400">${t.pyqFrequencyTag}</p>
+                            <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 font-mono text-xs text-emerald-300">
+                                PYQ Example: ${sampleExpr}
+                            </div>
+                        </div>
+
+                        <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between gap-2">
+                            <span class="text-xs font-mono text-slate-400">Target Speed: ≤ ${t.targetSeconds}s</span>
+                            <button type="button" onclick="openTrickLessonByIndex(${idx})"
+                                class="px-4 py-2 rounded-lg bg-amber-500/15 hover:bg-amber-500 text-amber-300 hover:text-slate-950 border border-amber-500/40 font-extrabold text-xs transition-colors cursor-pointer">
+                                1. Learn Trick → 2. Practice
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function startGuidedLevelFlow() {
+            const tricks = window.RRBClerkSpeedAcademyEngine.getTricksByLevel(academyState.selectedLevel);
+            const profile = academyState.profile || loadAcademyProfile();
+            const summaryMap = {};
+            (profile.trickSummaries || []).forEach(s => { summaryMap[s.trickId] = s; });
+
+            // Start at the first unmastered trick in the chosen level, or Trick #1 if all are mastered
+            let startIdx = 0;
+            for (let i = 0; i < tricks.length; i++) {
+                const st = summaryMap[tricks[i].trickId];
+                if (!st || st.masteryStatus !== 'MASTERED') {
+                    startIdx = i;
+                    break;
+                }
+            }
+            openTrickLessonByIndex(startIdx);
+        }
+
+        function openTrickLessonByIndex(idxInLevel) {
+            const tricks = window.RRBClerkSpeedAcademyEngine.getTricksByLevel(academyState.selectedLevel);
+            const safeIdx = Math.max(0, Math.min(tricks.length - 1, idxInLevel));
+            const trick = tricks[safeIdx];
+
+            academyState.isAiBoosterMode = false;
+            academyState.currentTrickIndexInLevel = safeIdx;
+            academyState.currentTrickId = trick.trickId;
+
+            renderTrickLessonScreen(trick, safeIdx, tricks.length);
+            showScreen('trickLessonScreen');
+        }
+
+        function renderTrickLessonScreen(trick, idxInLevel, totalInLevel) {
+            const levelMeta = LEVEL_META[trick.level] || LEVEL_META.easy;
+            document.getElementById('lessonStepBadge').textContent =
+                `TRICK ${idxInLevel + 1} OF ${totalInLevel} · STEP 1: LEARN SHORTCUT FIRST`;
+            document.getElementById('lessonLevelAndOrderLabel').textContent =
+                `${levelMeta.name} · Trick ${idxInLevel + 1} of ${totalInLevel}`;
+            document.getElementById('lessonPyqFreqTag').textContent = trick.pyqFrequencyTag;
+            document.getElementById('lessonTargetTimeTag').textContent = `RRB Clerk Target: ≤ ${trick.targetSeconds}s`;
+            document.getElementById('lessonTrickTitle').textContent = trick.title;
+
+            const modeBadge = document.getElementById('lessonSolveModeBadge');
+            if (trick.solveMode === 'ORAL') {
+                modeBadge.className = 'px-3.5 py-2 rounded-xl bg-emerald-950/90 border border-emerald-500/40 text-emerald-300 font-extrabold text-xs whitespace-nowrap self-start sm:self-center';
+                modeBadge.textContent = '🧠 100% Oral Execution (Zero Pen)';
+            } else {
+                modeBadge.className = 'px-3.5 py-2 rounded-xl bg-amber-950/90 border border-amber-500/40 text-amber-300 font-extrabold text-xs whitespace-nowrap self-start sm:self-center';
+                modeBadge.textContent = '✍️ Minimal 1-Line Pen Note + Mental';
+            }
+
+            document.getElementById('lessonFormulaSummary').textContent = trick.formulaSummary;
+            document.getElementById('lessonSlowMethodText').textContent = trick.slowSchoolWay;
+            document.getElementById('lessonFastTimeLabel').textContent = `≤ ${trick.targetSeconds}s`;
+            document.getElementById('lessonFastTrickText').textContent = trick.fastTopperTrick;
+            document.getElementById('lessonOralBlueprintText').textContent = trick.oralBlueprint;
+            document.getElementById('lessonPenBlueprintText').textContent = trick.penBlueprint;
+            document.getElementById('lessonPracticeCountLabel').textContent = `${academyState.questionsPerTrick} practice questions`;
+
+            const exContainer = document.getElementById('lessonWorkedExamplesContainer');
+            exContainer.innerHTML = (trick.workedExamples || []).map((ex, i) => `
+                <div class="p-4 sm:p-5 rounded-xl bg-slate-950/90 border border-slate-800 space-y-2.5">
+                    <div class="flex items-center justify-between text-xs font-mono">
+                        <span class="text-amber-400 font-bold">Worked Example 0${i + 1}</span>
+                        <span class="text-sky-400">${ex.pyqSource}</span>
+                    </div>
+                    <div class="p-3 rounded-lg bg-slate-900 border border-slate-800 font-mono text-base sm:text-lg font-extrabold text-white text-center">
+                        ${ex.expression}
+                    </div>
+                    <div class="space-y-1.5 text-xs text-slate-200 pt-1">
+                        <div>• ${ex.step1}</div>
+                        <div>• ${ex.step2}</div>
+                        <div class="text-emerald-400 font-bold">• ${ex.step3}</div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function startPracticeForCurrentTrick() {
+            academyState.isAiBoosterMode = false;
+            academyState.practiceQuestions = window.RRBClerkSpeedAcademyEngine.generatePracticeSetForTrick(
+                academyState.currentTrickId,
+                academyState.questionsPerTrick
+            );
+            launchPracticeSession();
+        }
+
+        function startAiWeakTrickBooster() {
+            const profile = loadAcademyProfile();
+            academyState.isAiBoosterMode = true;
+            academyState.practiceQuestions = window.RRBClerkSpeedAcademyEngine.generateAiBoosterPracticeSet(
+                profile,
+                academyState.selectedLevel,
+                6
+            );
+            launchPracticeSession();
+        }
+
+        function reopenCurrentTrickLesson() {
+            stopPracticeTimers();
+            const trick = window.RRBClerkSpeedAcademyEngine.TRICK_BY_ID[academyState.currentTrickId];
+            if (trick) {
+                const tricks = window.RRBClerkSpeedAcademyEngine.getTricksByLevel(trick.level);
+                const idx = tricks.findIndex(t => t.trickId === trick.trickId);
+                renderTrickLessonScreen(trick, Math.max(0, idx), tricks.length);
+            }
+            showScreen('trickLessonScreen');
+        }
+
+        function launchPracticeSession() {
+            academyState.currentQIndex = 0;
+            academyState.isAnsweredOrSkipped = false;
+            academyState.correctCount = 0;
+            academyState.wrongCount = 0;
+            academyState.skippedCount = 0;
+
+            showScreen('trickPracticeScreen');
+            startPracticeTimers();
+            renderCurrentPracticeQuestion();
+        }
+
+        function startPracticeTimers() {
+            stopPracticeTimers();
+            academyState.questionStartTimeMs = Date.now();
+            academyState.qTimerInterval = setInterval(() => {
+                if (!academyState.isAnsweredOrSkipped) {
+                    const sec = ((Date.now() - academyState.questionStartTimeMs) / 1000).toFixed(1);
+                    document.getElementById('pracQuestionTimerLive').textContent = `${sec}s`;
+                }
+            }, 150);
+        }
+
+        function stopPracticeTimers() {
+            if (academyState.qTimerInterval) {
+                clearInterval(academyState.qTimerInterval);
+                academyState.qTimerInterval = null;
+            }
+        }
+
+        function toggleLiveStepBreakdownHint() {
+            const box = document.getElementById('pracLiveHintBox');
+            if (box.classList.contains('hidden')) box.classList.remove('hidden');
+            else box.classList.add('hidden');
+        }
+
+        function renderCurrentPracticeQuestion() {
+            const q = academyState.practiceQuestions[academyState.currentQIndex];
+            const total = academyState.practiceQuestions.length;
+            academyState.isAnsweredOrSkipped = false;
+            academyState.questionStartTimeMs = Date.now();
+            academyState.currentTrickId = q.trickId;
+
+            document.getElementById('pracCurrentQNum').textContent = academyState.currentQIndex + 1;
+            document.getElementById('pracTotalQNum').textContent = total;
+            document.getElementById('pracLiveCorrect').textContent = academyState.correctCount;
+            document.getElementById('pracLiveWrong').textContent = academyState.wrongCount;
+            document.getElementById('pracLiveSkipped').textContent = academyState.skippedCount;
+
+            document.getElementById('pracActiveTrickBadge').textContent = academyState.isAiBoosterMode
+                ? `🎯 AI Booster · ${q.trickShortTag}`
+                : `Trick ${q.orderInLevel} Practice · ${q.trickShortTag}`;
+
+            document.getElementById('pracQuestionTimerLive').textContent = '0.0s';
+            document.getElementById('pracTargetTimeLabel').textContent = `Target: ≤ ${q.targetSeconds}s`;
+
+            const pct = Math.max(10, Math.round(((academyState.currentQIndex + 1) / total) * 100));
+            document.getElementById('pracProgressBar').style.width = `${pct}%`;
+
+            document.getElementById('pracActiveFormulaReminder').textContent = q.formulaSummary;
+            document.getElementById('pracLiveHintBox').classList.add('hidden');
+            document.getElementById('pracLiveHintOral').textContent = `🧠 Oral Execution: ${q.oralExecutionLine}`;
+            document.getElementById('pracLiveHintPen').textContent = `✍️ Rough Paper Rule: ${q.penNoteLine}`;
+
+            document.getElementById('pracQuestionTrickTitle').textContent = `${q.trickTitle} (${q.pyqFrequencyTag})`;
+
+            const solveTag = document.getElementById('pracSolveModeTag');
+            if (q.solveMode === 'ORAL') {
+                solveTag.className = 'px-2.5 py-1 rounded-lg bg-emerald-950/90 border border-emerald-500/40 text-emerald-300 font-bold text-xs';
+                solveTag.textContent = '🧠 Solve 100% Orally (No Pen)';
+            } else {
+                solveTag.className = 'px-2.5 py-1 rounded-lg bg-amber-950/90 border border-amber-500/40 text-amber-300 font-bold text-xs';
+                solveTag.textContent = '✍️ Max 1-Line Pen Note + Mental';
+            }
+
+            document.getElementById('pracExpressionText').textContent = q.expression;
+
+            const container = document.getElementById('pracOptionsContainer');
+            container.innerHTML = q.options.map((optVal, idx) => {
+                const letter = OPTION_LETTERS[idx];
+                return `
+                    <button type="button" id="pracOptionBtn_${idx}" onclick="handlePracticeSelectOption(${idx})"
+                        class="w-full p-4 rounded-xl border-2 border-slate-800 bg-slate-950/85 hover:border-amber-500/70 hover:bg-slate-900 text-left transition-all cursor-pointer flex items-center justify-between gap-3 group">
+                        <div class="flex items-center gap-3.5">
+                            <span id="pracOptionBadge_${idx}" class="w-8 h-8 rounded-lg bg-slate-800 group-hover:bg-amber-500/30 text-slate-300 group-hover:text-amber-300 font-mono font-bold text-sm flex items-center justify-center transition-colors">
+                                ${letter}
+                            </span>
+                            <span class="font-mono text-xl sm:text-2xl font-extrabold text-white tabular-nums">${optVal}</span>
+                        </div>
+                        <span id="pracOptionStatus_${idx}" class="text-xs font-bold text-slate-500">Select</span>
+                    </button>
+                `;
+            }).join('');
+
+            document.getElementById('pracFeedbackPanel').classList.add('hidden');
+            const skipBtn = document.getElementById('pracSkipBtn');
+            skipBtn.disabled = false;
+            skipBtn.className = 'px-5 py-3 rounded-xl border border-amber-500/40 bg-amber-500/10 hover:bg-amber-500/20 text-amber-300 font-bold text-sm transition-all cursor-pointer';
+
+            const nextText = document.getElementById('pracNextBtnText');
+            nextText.textContent = (academyState.currentQIndex + 1 === total)
+                ? 'Finish Practice Set & View Trick Checkpoint →'
+                : 'Next Practice Question →';
+        }
+
+        function handlePracticeSelectOption(optionIndex) {
+            if (academyState.isAnsweredOrSkipped) return;
+            const q = academyState.practiceQuestions[academyState.currentQIndex];
+            const elapsed = Math.max(0.2, +((Date.now() - academyState.questionStartTimeMs) / 1000).toFixed(1));
+
+            academyState.isAnsweredOrSkipped = true;
+            q.selectedOptionIndex = optionIndex;
+            q.timeTakenSec = elapsed;
+
+            const isCorrect = optionIndex === q.correctIndex;
+            q.status = isCorrect ? 'correct' : 'wrong';
+            if (isCorrect) academyState.correctCount++;
+            else academyState.wrongCount++;
+
+            document.getElementById('pracLiveCorrect').textContent = academyState.correctCount;
+            document.getElementById('pracLiveWrong').textContent = academyState.wrongCount;
+
+            q.options.forEach((_, idx) => {
+                const btn = document.getElementById(`pracOptionBtn_${idx}`);
+                const badge = document.getElementById(`pracOptionBadge_${idx}`);
+                const statusEl = document.getElementById(`pracOptionStatus_${idx}`);
+                btn.disabled = true;
+
+                if (idx === q.correctIndex) {
+                    btn.className = 'w-full p-4 rounded-xl border-2 border-emerald-500 bg-emerald-950/30 text-left flex items-center justify-between gap-3';
+                    badge.className = 'w-8 h-8 rounded-lg bg-emerald-600 text-white font-mono font-bold text-sm flex items-center justify-center';
+                    statusEl.className = 'text-xs font-extrabold text-emerald-400';
+                    statusEl.textContent = '✓ Correct';
+                } else if (idx === optionIndex && !isCorrect) {
+                    btn.className = 'w-full p-4 rounded-xl border-2 border-rose-500 bg-rose-950/30 text-left flex items-center justify-between gap-3';
+                    badge.className = 'w-8 h-8 rounded-lg bg-rose-600 text-white font-mono font-bold text-sm flex items-center justify-center';
+                    statusEl.className = 'text-xs font-extrabold text-rose-400';
+                    statusEl.textContent = '✗ Your Pick';
+                } else {
+                    btn.className = 'w-full p-4 rounded-xl border-2 border-slate-800/60 bg-slate-950/40 opacity-50 text-left flex items-center justify-between gap-3';
+                    statusEl.textContent = '';
+                }
+            });
+
+            const skipBtn = document.getElementById('pracSkipBtn');
+            skipBtn.disabled = true;
+            skipBtn.className = 'px-5 py-3 rounded-xl border border-slate-800 bg-slate-900 text-slate-600 font-bold text-sm cursor-not-allowed';
+
+            renderPracticeFeedback(q, isCorrect ? 'correct' : 'wrong');
+        }
+
+        function handlePracticeSkip() {
+            if (academyState.isAnsweredOrSkipped) {
+                advancePracticeOrCheckpoint();
+                return;
+            }
+            const q = academyState.practiceQuestions[academyState.currentQIndex];
+            const elapsed = Math.max(0.1, +((Date.now() - academyState.questionStartTimeMs) / 1000).toFixed(1));
+
+            academyState.isAnsweredOrSkipped = true;
+            q.selectedOptionIndex = null;
+            q.timeTakenSec = elapsed;
+            q.status = 'skipped';
+            academyState.skippedCount++;
+
+            document.getElementById('pracLiveSkipped').textContent = academyState.skippedCount;
+
+            q.options.forEach((_, idx) => {
+                const btn = document.getElementById(`pracOptionBtn_${idx}`);
+                const badge = document.getElementById(`pracOptionBadge_${idx}`);
+                const statusEl = document.getElementById(`pracOptionStatus_${idx}`);
+                btn.disabled = true;
+
+                if (idx === q.correctIndex) {
+                    btn.className = 'w-full p-4 rounded-xl border-2 border-amber-500 bg-amber-950/25 text-left flex items-center justify-between gap-3';
+                    badge.className = 'w-8 h-8 rounded-lg bg-amber-500 text-slate-950 font-mono font-bold text-sm flex items-center justify-center';
+                    statusEl.className = 'text-xs font-extrabold text-amber-400';
+                    statusEl.textContent = 'Correct Option';
+                } else {
+                    btn.className = 'w-full p-4 rounded-xl border-2 border-slate-800/60 bg-slate-950/40 opacity-50 text-left flex items-center justify-between gap-3';
+                    statusEl.textContent = '';
+                }
+            });
+
+            const skipBtn = document.getElementById('pracSkipBtn');
+            skipBtn.disabled = true;
+            skipBtn.className = 'px-5 py-3 rounded-xl border border-slate-800 bg-slate-900 text-slate-600 font-bold text-sm cursor-not-allowed';
+
+            renderPracticeFeedback(q, 'skipped');
+        }
+
+        function handlePracticeNext() {
+            if (!academyState.isAnsweredOrSkipped) {
+                handlePracticeSkip();
+                return;
+            }
+            advancePracticeOrCheckpoint();
+        }
+
+        function renderPracticeFeedback(q, outcome) {
+            const panel = document.getElementById('pracFeedbackPanel');
+            const heading = document.getElementById('pracFeedbackHeading');
+            const speedBadge = document.getElementById('pracFeedbackSpeedBadge');
+            const targetSecEl = document.getElementById('pracFeedbackTargetSec');
+            const stepsList = document.getElementById('pracFeedbackStepsList');
+            const penRule = document.getElementById('pracFeedbackPenRule');
+
+            panel.classList.remove('hidden');
+            const correctLetter = OPTION_LETTERS[q.correctIndex];
+            const isFast = q.timeTakenSec <= q.targetSeconds;
+
+            if (outcome === 'correct') {
+                panel.className = 'p-5 rounded-xl border border-emerald-500/50 bg-emerald-950/20 space-y-3';
+                heading.className = 'text-sm sm:text-base font-extrabold text-emerald-400';
+                heading.textContent = isFast
+                    ? `⚡ Fast & Correct! Option (${correctLetter}) ${q.answer}`
+                    : `✓ Correct, But Took ${q.timeTakenSec}s (Target ≤ ${q.targetSeconds}s)`;
+            } else if (outcome === 'wrong') {
+                const pickedLetter = OPTION_LETTERS[q.selectedOptionIndex];
+                panel.className = 'p-5 rounded-xl border border-rose-500/50 bg-rose-950/20 space-y-3';
+                heading.className = 'text-sm sm:text-base font-extrabold text-rose-400';
+                heading.textContent = `✗ Wrong (You picked ${pickedLetter}). Correct Answer: (${correctLetter}) ${q.answer}`;
+            } else {
+                panel.className = 'p-5 rounded-xl border border-amber-500/50 bg-amber-950/20 space-y-3';
+                heading.className = 'text-sm sm:text-base font-extrabold text-amber-400';
+                heading.textContent = `⏭ Skipped · Correct Answer: (${correctLetter}) ${q.answer}`;
+            }
+
+            speedBadge.className = isFast ? 'text-xs font-mono font-bold text-emerald-300' : 'text-xs font-mono font-bold text-amber-300';
+            speedBadge.textContent = `Time: ${q.timeTakenSec}s | Target: ≤ ${q.targetSeconds}s`;
+            targetSecEl.textContent = q.targetSeconds;
+
+            stepsList.innerHTML = (q.liveTrickSteps || []).map(s => `<div>• ${s}</div>`).join('');
+            penRule.textContent = `✍️ Exam Rough-Sheet Rule: ${q.penNoteLine}`;
+        }
+
+        function advancePracticeOrCheckpoint() {
+            if (academyState.currentQIndex + 1 < academyState.practiceQuestions.length) {
+                academyState.currentQIndex++;
+                renderCurrentPracticeQuestion();
+            } else {
+                showTrickCheckpointScreen();
+            }
+        }
+
+        function showTrickCheckpointScreen() {
+            stopPracticeTimers();
+            const qs = academyState.practiceQuestions;
+            const total = qs.length;
+            const correct = qs.filter(q => q.status === 'correct').length;
+            const wrong = qs.filter(q => q.status === 'wrong').length;
+            const skipped = qs.filter(q => q.status === 'skipped').length;
+            const acc = total > 0 ? Math.round((correct / total) * 100) : 0;
+
+            const answeredQs = qs.filter(q => q.status === 'correct' || q.status === 'wrong');
+            const avgSec = answeredQs.length > 0
+                ? +(answeredQs.reduce((a, b) => a + (b.timeTakenSec || 0), 0) / answeredQs.length).toFixed(1)
+                : 0;
+
+            const targetSec = qs[0] ? qs[0].targetSeconds : 12;
+            const fastCount = qs.filter(q => q.status === 'correct' && q.timeTakenSec <= q.targetSeconds).length;
+
+            // Update persistent AI profile in localStorage
+            const existing = loadAcademyProfile();
+            const updatedProfile = window.RRBClerkSpeedAcademyEngine.updateAcademyProgressProfile(qs, existing);
+            saveAcademyProfile(updatedProfile);
+            academyState.profile = updatedProfile;
+
+            const currentTrick = window.RRBClerkSpeedAcademyEngine.TRICK_BY_ID[academyState.currentTrickId];
+            const tricksInLevel = window.RRBClerkSpeedAcademyEngine.getTricksByLevel(academyState.selectedLevel);
+
+            document.getElementById('checkpointTitle').textContent = academyState.isAiBoosterMode
+                ? 'AI Weak-Trick Booster Set Complete!'
+                : `Trick ${currentTrick ? currentTrick.orderInLevel : 1} Practice Complete: ${currentTrick ? currentTrick.shortTag : ''}`;
+
+            document.getElementById('cpAccuracyVal').textContent = `${acc}%`;
+            document.getElementById('cpScoreBreakdown').textContent = `${correct} Correct · ${wrong} Wrong · ${skipped} Skipped`;
+            document.getElementById('cpAvgSpeedVal').textContent = `${avgSec}s`;
+            document.getElementById('cpTargetSpeedSub').textContent = `Target: ≤ ${targetSec}s / Q`;
+            document.getElementById('cpFastCountVal').textContent = `${fastCount} / ${total}`;
+            document.getElementById('cpTotalMasteredVal').textContent = `${updatedProfile.masteredCount || 0} / 12`;
+
+            const badge = document.getElementById('checkpointMasteryBadge');
+            const verdictH = document.getElementById('cpAiVerdictHeading');
+            const verdictD = document.getElementById('cpAiVerdictDetail');
+
+            if (acc >= 80 && answeredQs.length > 0 && avgSec <= targetSec) {
+                badge.className = 'px-4 py-2 rounded-xl bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 font-extrabold text-xs sm:text-sm';
+                badge.textContent = '⚡ Trick Mastered at Topper Speed!';
+                verdictH.textContent = 'AI Coach Verdict: Topper Speed Achieved! Move to the Next Trick.';
+                verdictD.textContent = `You solved this pattern in ${avgSec}s average (beating the ${targetSec}s RRB Clerk benchmark) with ${acc}% accuracy. You are ready to learn the next shortcut trick!`;
+            } else if (acc >= 80) {
+                badge.className = 'px-4 py-2 rounded-xl bg-amber-500/20 border border-amber-500/40 text-amber-300 font-extrabold text-xs sm:text-sm';
+                badge.textContent = `🐢 Accurate (${acc}%), Needs Faster Speed`;
+                verdictH.textContent = `AI Coach Verdict: Good Accuracy, Cut ${Math.max(1, (avgSec - targetSec).toFixed(1))}s by Stopping Pen Work`;
+                verdictD.textContent = `You understood the trick (${acc}% accuracy), but averaged ${avgSec}s vs ${targetSec}s target. You can advance to the next trick now or do 5 more quick oral reps.`;
+            } else {
+                badge.className = 'px-4 py-2 rounded-xl bg-rose-500/20 border border-rose-500/40 text-rose-300 font-extrabold text-xs sm:text-sm';
+                badge.textContent = `↻ ${acc}% Accuracy — Review Steps Below`;
+                verdictH.textContent = 'AI Coach Verdict: Check the 3-Step Trick Solutions Below Before Moving On';
+                verdictD.textContent = `Read the step-by-step trick breakdown for the questions below, then either practice 5 more questions on this trick or continue to the next trick lesson.`;
+            }
+
+            // Configure "Learn Next Trick" button for seamless Trick 1 -> Practice -> Trick 2 -> Practice flow
+            const nextBtnText = document.getElementById('cpNextTrickPrimaryBtnText');
+            const nextIdx = academyState.currentTrickIndexInLevel + 1;
+            if (nextIdx < tricksInLevel.length) {
+                const nextTrick = tricksInLevel[nextIdx];
+                nextBtnText.textContent = `Learn Next Trick: Trick #${nextIdx + 1} (${nextTrick.shortTag}) →`;
+            } else {
+                const nextLvl = LEVEL_META[academyState.selectedLevel].nextLevel;
+                if (nextLvl) {
+                    nextBtnText.textContent = `Level Complete! Advance to ${LEVEL_META[nextLvl].shortName} Trick #1 →`;
+                } else {
+                    nextBtnText.textContent = `All 3 Levels Explored! Launch AI Weak-Trick Booster →`;
+                }
+            }
+
+            // Render Question-by-Question Review
+            const logEl = document.getElementById('cpReviewLogContainer');
+            logEl.innerHTML = qs.map(q => {
+                const isFast = q.status === 'correct' && q.timeTakenSec <= q.targetSeconds;
+                const statusBadge = q.status === 'correct'
+                    ? (isFast
+                        ? `<span class="text-xs font-bold text-emerald-400">⚡ Fast &amp; Correct (${q.timeTakenSec}s / ${q.targetSeconds}s)</span>`
+                        : `<span class="text-xs font-bold text-amber-400">✓ Correct (${q.timeTakenSec}s vs ${q.targetSeconds}s target)</span>`)
+                    : (q.status === 'wrong'
+                        ? `<span class="text-xs font-bold text-rose-400">✗ Wrong · Correct: (${OPTION_LETTERS[q.correctIndex]}) ${q.answer}</span>`
+                        : `<span class="text-xs font-bold text-amber-400">⏭ Skipped · Answer: (${OPTION_LETTERS[q.correctIndex]}) ${q.answer}</span>`);
+
+                return `
+                    <div class="p-4 rounded-xl bg-slate-950/85 border border-slate-800 space-y-2">
+                        <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+                            <span class="font-mono font-bold text-slate-300">#${q.id} · ${q.trickShortTag}</span>
+                            ${statusBadge}
+                        </div>
+                        <p class="font-mono text-base sm:text-lg font-extrabold text-white">${q.expression}</p>
+                        <div class="pt-1 border-t border-slate-800/80 text-xs space-y-1 text-slate-300">
+                            ${(q.liveTrickSteps || []).map(s => `<div>• ${s}</div>`).join('')}
+                            <div class="text-emerald-300 font-semibold">✍️ Pen Rule: ${q.penNoteLine}</div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            showScreen('trickCheckpointScreen');
+        }
+
+        function repeatCurrentTrickPracticeSet() {
+            startPracticeForCurrentTrick();
+        }
+
+        function advanceToNextTrickInSequence() {
+            const tricksInLevel = window.RRBClerkSpeedAcademyEngine.getTricksByLevel(academyState.selectedLevel);
+            const nextIdx = academyState.currentTrickIndexInLevel + 1;
+
+            if (nextIdx < tricksInLevel.length) {
+                openTrickLessonByIndex(nextIdx);
+                return;
+            }
+
+            const nextLvl = LEVEL_META[academyState.selectedLevel].nextLevel;
+            if (nextLvl) {
+                selectAcademyLevel(nextLvl);
+                openTrickLessonByIndex(0);
+            } else {
+                startAiWeakTrickBooster();
+            }
+        }
+
+        function returnToAcademyHub() {
+            stopPracticeTimers();
+            renderAcademyHub();
+            showScreen('academyHubScreen');
+        }
+
+        // Keyboard shortcuts during Practice Set
+        document.addEventListener('keydown', (e) => {
+            const practiceVisible = !document.getElementById('trickPracticeScreen').classList.contains('hidden');
+            if (!practiceVisible) return;
+
+            const key = e.key.toUpperCase();
+            if (!academyState.isAnsweredOrSkipped) {
+                if (key === '1' || key === 'A') { e.preventDefault(); handlePracticeSelectOption(0); }
+                else if (key === '2' || key === 'B') { e.preventDefault(); handlePracticeSelectOption(1); }
+                else if (key === '3' || key === 'C') { e.preventDefault(); handlePracticeSelectOption(2); }
+                else if (key === '4' || key === 'D') { e.preventDefault(); handlePracticeSelectOption(3); }
+                else if (key === 'S') { e.preventDefault(); handlePracticeSkip(); }
+            } else if (e.key === 'Enter' || e.key === 'ArrowRight') {
+                e.preventDefault();
+                handlePracticeNext();
+            }
+        });
+
+        window.addEventListener('DOMContentLoaded', () => {
+            renderAcademyHub();
+            const params = new URLSearchParams(window.location.search);
+            const lvl = params.get('level');
+            if (lvl && ['easy', 'moderate', 'hard'].includes(lvl)) {
+                selectAcademyLevel(lvl);
+            }
+            if (params.get('autostart') === '1') {
+                startGuidedLevelFlow();
+            }
+        });
+    </script>
+</body>
+</html>
